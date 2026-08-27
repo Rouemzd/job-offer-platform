@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <title>Frontend</title>
+
+  <base href="/">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/images/header/favicon.ico">
+
+  <!-- CSS -->
+  <link rel="stylesheet" type="text/css" href="assets/css/animate.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/font-awesome.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/fonts.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/reset.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/owl.theme.default.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/flaticon.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/style_II.css">
+  <link rel="stylesheet" type="text/css" href="assets/css/responsive2.css">
+
+</head>
+
+<body>
+
+  <app-root></app-root>
+
+  <!-- JavaScript -->
+  <script src="assets/js/jquery_min.js"></script>
+  <script src="assets/js/bootstrap.js"></script>
+  <script src="assets/js/jquery.menu-aim.js"></script>
+  <script src="assets/js/jquery.countTo.js"></script>
+  <script src="assets/js/jquery.inview.min.js"></script>
+  <script src="assets/js/owl.carousel.js"></script>
+  <script src="assets/js/modernizr.js"></script>
+  <script src="assets/js/jquery.magnific-popup.js"></script>
+  <script src="assets/js/custom_II.js"></script>
+
+  <!-- Google Maps -->
+  <script>
+    function initMap() {
+      var uluru = {
+        lat: -36.742775,
+        lng: 174.731559
+      };
+
+      var map = new google.maps.Map(document.getElementById('map'), {
+        zoom: 15,
+        scrollwheel: false,
+        center: uluru
+      });
+
+      var marker = new google.maps.Marker({
+        position: uluru,
+        map: map
+      });
+    }
+  </script>
+
+  <script
+    async
+    defer
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBctr8WYTfFDi_oGbPEolSDzn4VZaAKVK0&callback=initMap">
+  </script>
+
+</body>
+</html>

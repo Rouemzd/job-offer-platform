@@ -1,0 +1,199 @@
+<!-- Top Scroll End -->
+<app-menu></app-menu>
+    <!-- jp Tittle Wrapper Start -->
+    <div class="jp_tittle_main_wrapper">
+        <div class="jp_tittle_img_overlay"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="jp_tittle_heading_wrapper">
+                        <div class="jp_tittle_heading">
+                            <h2>Inscription</h2>
+                        </div>
+                        <div class="jp_tittle_breadcrumb_main_wrapper">
+                            <div class="jp_tittle_breadcrumb_wrapper">
+                                <ul>
+                                    <li><a routerLink="/home">Accueil</a> <i class="fa fa-angle-right"></i></li>
+                                    <li>Inscription</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- jp Tittle Wrapper End -->
+
+    <!-- jp register wrapper start -->
+    <div class="register_section">
+        <!-- register_form_wrapper -->
+        <div class="register_tab_wrapper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-10 col-md-offset-1">
+                        <div role="tabpanel">
+
+                            <!-- Nav tabs -->
+                            <ul id="tabOne" class="nav register-tabs">
+                                <li class="active"><a href="#contentOne-1" data-toggle="tab">compte personnel <br>
+                                        <span>je recherche un emploi</span></a>
+                                </li>
+                                <li><a href="#contentOne-2" data-toggle="tab">compte entreprise <br> <span>Nous recrutons des employés</span></a>
+                                </li>
+                            </ul>
+
+                            <!-- Tab panes -->
+                            <div class="tab-content">
+                                <div class="tab-pane fade in active register_left_form" id="contentOne-1">
+                                    <div class="jp_regiter_top_heading">
+                                        <p>Les champs marqués * sont obligatoires</p>
+                                    </div>
+                                    <div class="row">
+                                        <form [formGroup]="registerForm" (ngSubmit)="addNewCandidat()">
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <label for="nom">Nom *</label>
+                                                <input type="text" id="nom" formControlName="nom" placeholder="Nom *">
+                                                <small class="text-danger"
+                                                    *ngIf="nom?.invalid && nom?.touched">
+                                                    {{ getErrorMessage(nom, 'nom') }}
+                                                </small>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <label for="prenom">Prénom *</label>
+                                                <input type="text" id="prenom" formControlName="prenom" placeholder="Prénom *">
+                                                <small class="text-danger"
+                                                    *ngIf="prenom?.invalid && prenom?.touched">
+                                                    {{ getErrorMessage(prenom, 'prenom') }}
+                                                </small>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <label for="email">Email *</label>
+                                                <input type="email" id="email" formControlName="email" placeholder="Email *">
+                                                <small class="text-danger"
+                                                    *ngIf="email?.invalid && email?.touched">
+                                                    {{ getErrorMessage(email, 'email') }}
+                                                </small>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <label for="mdp">Mot de passe *</label>
+                                                <input type="password" id="mdp" formControlName="mdp" placeholder="Mot de passe *">
+                                                <small class="text-danger"
+                                                    *ngIf="mdp?.invalid && mdp?.touched">
+                                                    {{ getErrorMessage(mdp, 'mdp') }}
+                                                </small>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <label for="tlf">Téléphone *</label>
+                                                <input type="tel" id="tlf" formControlName="tlf" placeholder="Téléphone *">
+                                                <small class="text-danger"
+                                                    *ngIf="tlf?.invalid && tlf?.touched">
+                                                    {{ getErrorMessage(tlf, 'tlf') }}
+                                                </small>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <label for="address">Adresse *</label>
+                                                <input type="text" id="address" formControlName="address" placeholder="Adresse *">
+                                                <small class="text-danger"
+                                                    *ngIf="address?.invalid && address?.touched">
+                                                    {{ getErrorMessage(address, 'address') }}
+                                                </small>
+                                            </div>
+                                            <div class="form-group col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                                <div class="check-box text-center">
+                                                    <input type="checkbox" name="shipping-option" id="account-option_1">
+                                                    &ensp;
+                                                    <label for="account-option_1">J'accepte les <a href="#"
+                                                            class="check_box_anchr">Conditions Générales d'Utilisation</a> du portail d'emploi</label>
+                                                </div>
+                                            </div>
+                                            <div class="login_btn_wrapper register_btn_wrapper login_wrapper">
+                                                <button type="submit" class="btn btn-primary login_btn">S'inscrire</button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                    <div class="login_message">
+                                        <p>Déjà membre ? <a routerLink="/login"> Se connecter </a></p>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade register_left_form" id="contentOne-2">
+                                    <div class="jp_regiter_top_heading">
+                                        <p>Les champs marqués * sont obligatoires</p>
+                                    </div>
+                                    <div class="row clearfix">
+                                        <form action="#" data-toggle="validator">
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <input type="text" name="field-name" value="" placeholder="Nom d'utilisateur*"
+                                                    required>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <input type="email" name="field-name" value="" placeholder="Email*"
+                                                    required>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <input type="password" name="password" value="" placeholder="Mot de passe*"
+                                                    onChange="onChange()" required>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <input type="password" name="confirm" value="" onChange="onChange()"
+                                                    placeholder="Confirmer le mot de passe*" required>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <input type="tel" id="phone" name="phone" placeholder="Numéro de téléphone"
+                                                    pattern="[7-9]{1}[0-9]{9}" required>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <input type="text" name="field-name" value="" placeholder="Nom de l'entreprise"
+                                                    required>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <input type="text" name="field-name" value="" placeholder="Site web"
+                                                    required>
+                                            </div>
+                                            <!--Form Group-->
+                                            <div class="form-group col-md-6 col-sm-6 col-xs-12">
+                                                <input type="text" name="field-name" value=""
+                                                    placeholder="Adresse">
+                                            </div>
+                                            <div class="form-group col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                                <div class="check-box text-center">
+                                                    <input type="checkbox" name="shipping-option" id="account-option_2">
+                                                    &ensp;
+                                                    <label for="account-option_2">J'accepte les <a href="#"
+                                                            class="check_box_anchr">Conditions Générales d'Utilisation</a> du portail d'emploi</label>
+                                                </div>
+                                            </div>
+                                            <div class="login_btn_wrapper register_btn_wrapper login_wrapper">
+                                                <button type="submit" class="btn btn-primary login_btn">S'inscrire</button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                    <div class="login_message">
+                                        <p>Déjà membre ? <a href="#"> Se connecter </a> </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="btm_txt_register_form">Si vous utilisez un ordinateur public ou partagé, nous vous recommandons de vous déconnecter afin d'éviter tout accès non autorisé à votre compte.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- jp register wrapper end -->
+
+    <app-footer></app-footer>
+

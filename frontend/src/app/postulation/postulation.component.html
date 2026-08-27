@@ -1,0 +1,115 @@
+<!-- Top Scroll End -->
+<app-menu></app-menu>
+    <!-- jp Tittle Wrapper Start -->
+    <div class="jp_tittle_main_wrapper">
+        <div class="jp_tittle_img_overlay"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="jp_tittle_heading_wrapper">
+                        <div class="jp_tittle_heading">
+                            <h2>Contactez-nous</h2>
+                        </div>
+                        <div class="jp_tittle_breadcrumb_main_wrapper">
+                            <div class="jp_tittle_breadcrumb_wrapper">
+                                <ul>
+                                    <li><a routerLink="/home">Accueil</a> <i class="fa fa-angle-right"></i></li>
+                                    <li>Contact</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- jp Tittle Wrapper End -->
+    <!-- jp Contact heading Wrapper Start -->
+   
+  
+    <!-- jp Contact heading Wrapper End -->
+    <!-- jp Contact form Wrapper Start -->
+    <div class="jp_contact_form_main_wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="jp_contact_form_heading_wrapper">
+                        <h2>Contactez nous</h2>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
+                    <div class="jp_contact_form_box">
+                        <form (ngSubmit)="postulation()" (submit)="$event.preventDefault()">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <div class="mb-3">
+                                <label for="cv" class="form-label">CV</label>
+                                <input (change)="OnSelectFile($event)"
+                                    type="file"
+                                    id="cv"
+                                    name="cv"
+                                    class="form-control"
+                                >
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <div class="jp_contact_form_btn_wrapper">
+                                <ul>
+                                    <li>
+                                        <button type="submit" class="btn" style="background:none;border:none;padding:0;">
+                                            <i class="fa fa-plus-circle"></i>&nbsp; ENVOYER
+                                        </button>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                    <div class="jp_contact_right_box_wrapper">
+                        <div class="jp_contact_form_add_heading_wrapper">
+                            <h2>Informations de contact</h2>
+                        </div>
+                        <div class="jp_form_add_wrapper gc_map_add_wrapper1">
+                            <div class="jp_map_location_icon_wrapper">
+                                <i class="fa fa-map-marker"></i>
+                            </div>
+                            <div class="gc_map_location_icon_cont_wrapper">
+                                <h3>Tunis</h3>
+                            </div>
+                        </div>
+                        <div class="jp_form_add_wrapper gc_map_add_wrapper2">
+                            <div class="jp_map_location_icon_wrapper">
+                                <i class="fa fa-phone"></i>
+                            </div>
+                            <div class="gc_map_location_icon_cont_wrapper gc_map_location_icon_cont_wrapper2">
+                                <h3> +216 71 123 456</h3>
+                            </div>
+                        </div>
+                        <div class="jp_form_add_wrapper gc_map_add_wrapper2">
+                            <div class="jp_map_location_icon_wrapper">
+                                <i class="fa fa-fax"></i>
+                            </div>
+                            <div class="gc_map_location_icon_cont_wrapper gc_map_location_icon_cont_wrapper3">
+                                <h3> +216 71 123 456</h3>
+                            </div>
+                        </div>
+                        <div class="jp_form_add_wrapper gc_map_add_wrapper3">
+                            <div class="jp_map_location_icon_wrapper">
+                                <i class="fa fa-envelope"></i>
+                            </div>
+                            <div class="gc_map_location_icon_cont_wrapper gc_map_location_icon_cont_wrapper4">
+                                <h3> <a href="#">OffreD'emploi@exaple.com</a></h3>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- jp Contact form Wrapper End -->
+    <!-- jp downlord Wrapper Start -->
+   
+    <!-- jp downlord Wrapper End -->
+    <app-footer></app-footer>

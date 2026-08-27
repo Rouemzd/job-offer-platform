@@ -1,0 +1,68 @@
+<div style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f5f6fa;">
+  <div style="width: 100%; max-width: 750px; padding: 20px;">
+    <div class="card">
+      <div class="card-body p-4">
+
+        <form [formGroup]="updateadminForm" (ngSubmit)="updateadmin()">
+
+          <div class="row mb-3">
+            <div class="col-12">
+              <h6 class="text-primary mb-3">Personal Details</h6>
+            </div>
+
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 mb-3">
+              <label class="form-label">Nom</label>
+              <input type="text" class="form-control" formControlName="nom" placeholder="nom"
+                [class.is-invalid]="nom?.invalid && nom?.touched">
+              <div class="invalid-feedback" *ngIf="nom?.errors?.['required']">Nom requis.</div>
+              <div class="invalid-feedback" *ngIf="nom?.errors?.['minlength']">Minimum 4 caractères.</div>
+            </div>
+
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 mb-3">
+              <label class="form-label">Prénom</label>
+              <input type="text" class="form-control" formControlName="prenom" placeholder="prénom"
+                [class.is-invalid]="prenom?.invalid && prenom?.touched">
+              <div class="invalid-feedback">Prénom requis.</div>
+            </div>
+
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" formControlName="email" placeholder="Enter email ID"
+                [class.is-invalid]="email?.invalid && email?.touched">
+              <div class="invalid-feedback">Email invalide.</div>
+            </div>
+
+            <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 mb-3">
+              <label class="form-label">Mot de passe</label>
+              <input type="password" class="form-control" formControlName="mdp"
+                placeholder="Laisser vide pour ne pas changer">
+            </div>
+
+            <div class="col-12 mb-3">
+              <label class="form-label">Rôle</label>
+              <select class="form-select" formControlName="role"
+                [class.is-invalid]="role?.invalid && role?.touched">
+                <option value="" disabled>Sélectionner un rôle</option>
+                <option value="admin">Admin</option>
+                <option value="superadmin">Super Admin</option>
+              </select>
+              <div class="invalid-feedback">Rôle requis.</div>
+              <small *ngIf="!isSuperAdmin" class="text-danger">
+                Vous n'avez pas le droit de modifier le rôle
+              </small>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12 d-flex justify-content-end gap-2">
+              <button type="button" class="btn btn-light" [routerLink]="['/profile']">Cancel</button>
+              <button type="submit" class="btn btn-primary">Update</button>
+            </div>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+</div>

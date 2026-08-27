@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-startbar="light" data-bs-theme="light">
+
+    
+<!-- Mirrored from mannatthemes.com/rizz/default/forms-elements.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 17 Jul 2026 08:44:40 GMT -->
+<head>
+        
+
+        <meta charset="utf-8" />
+                <title>Rizz | Rizz - Admin & Dashboard Template</title>
+                <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+                <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+                <meta content="" name="author" />
+                <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+                <!-- App favicon -->
+                
+
+    </head>
+
+    
+    <!-- Top Bar Start -->
+    <body>
+        <!-- Top Bar Start -->
+        <app-header> </app-header>
+        <!-- Top Bar End -->
+        <!-- leftbar-tab-menu -->
+        <app-menu></app-menu>
+        <!--end startbar-->
+        <div class="startbar-overlay d-print-none"></div>
+        <!-- end leftbar-tab-menu-->
+
+
+        <div class="page-wrapper">
+
+            <!-- Page Content-->
+            <div class="page-content">
+                <div class="container-xxl">
+
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-header">
+                                    <div class="row align-items-center">
+                                        <div class="col">                      
+                                            <h4 class="card-title">ajouter administrateur</h4>                      
+                                        </div><!--end col-->
+                                    </div>  <!--end row-->                                  
+                                </div><!--end card-header-->
+                                <div class="card-body pt-0">
+                                    <form (ngSubmit)=" addNewAdmin()" [formGroup]="adminForm"> 
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                            <div class="mb-3 row">
+                                                <label for="example-text-input" class="col-sm-2 col-form-label text-end">Nom</label>
+                                                <div class="col-sm-10">
+                                                    <input formControlName="nom" class="form-control" type="text" value="Artisanal kale" id="example-text-input">
+                                                </div>
+                                            </div>
+                                            <div class="mb-3 row">
+                                                <label for="example-email-input" class="col-sm-2 col-form-label text-end">Prénom</label>
+                                                <div class="col-sm-10">
+                                                    <input formControlName="prenom" class="form-control" type="text" value="bootstrap@example.com" id="example-email-input">
+                                                </div>
+                                            </div> 
+                                            <div class="mb-3 row">
+                                                <label for="example-tel-input" class="col-sm-2 col-form-label text-end">Email</label>
+                                                <div class="col-sm-10">
+                                                    <input formControlName="email" class="form-control" type="email" value="1-(555)-555-5555" id="example-tel-input">
+                                                </div>
+                                            </div>
+                                            <div class="mb-3 row">
+                                                <label for="example-mdp-input" class="col-sm-2 col-form-label text-end">mdp</label>
+                                                <div class="col-sm-10">
+                                                <input formControlName="mdp" class="form-control" type="password" id="example-mdp-input">                                                </div>
+                                            </div>
+                                            <div class="mb-3 row">
+                                                <label for="example-number-input" class="col-sm-2 col-form-label text-end">Role</label>
+                                                <div class="col-sm-10">
+                                                    <select formControlName="role" class="form-select" aria-label="Default select example">
+                                                        <option selected>Open this select menu</option>
+                                                        <option value="superAdmin">super Admin</option>
+                                                        <option value="sousAdmin">sous admin</option>
+                                                    </select>
+                                                </div>
+                                            </div>                                    
+                                        </div><!--end col-->
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Ajouter</button> <!--end row--> 
+                                    </form>             
+                                </div><!--end card-body--> 
+                            </div><!--end card--> 
+                        </div> <!--end col-->                                                       
+                    </div><!--end row-->
+
+                    
+
+                    
+                    
+                   
+                   
+                </div><!-- container -->
+                <!--Start Rightbar-->
+                <!--Start Rightbar/offcanvas-->
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="Appearance" aria-labelledby="AppearanceLabel">
+                    <div class="offcanvas-header border-bottom justify-content-between">
+                      <h5 class="m-0 font-14" id="AppearanceLabel">Appearance</h5>
+                      <button type="button" class="btn-close text-reset p-0 m-0 align-self-center" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">  
+                        <h6>Account Settings</h6>
+                        <div class="p-2 text-start mt-3">
+                            <div class="form-check form-switch mb-2">
+                                <input class="form-check-input" type="checkbox" id="settings-switch1">
+                                <label class="form-check-label" for="settings-switch1">Auto updates</label>
+                            </div><!--end form-switch-->
+                            <div class="form-check form-switch mb-2">
+                                <input class="form-check-input" type="checkbox" id="settings-switch2" checked>
+                                <label class="form-check-label" for="settings-switch2">Location Permission</label>
+                            </div><!--end form-switch-->
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="settings-switch3">
+                                <label class="form-check-label" for="settings-switch3">Show offline Contacts</label>
+                            </div><!--end form-switch-->
+                        </div><!--end /div-->
+                        <h6>General Settings</h6>
+                        <div class="p-2 text-start mt-3">
+                            <div class="form-check form-switch mb-2">
+                                <input class="form-check-input" type="checkbox" id="settings-switch4">
+                                <label class="form-check-label" for="settings-switch4">Show me Online</label>
+                            </div><!--end form-switch-->
+                            <div class="form-check form-switch mb-2">
+                                <input class="form-check-input" type="checkbox" id="settings-switch5" checked>
+                                <label class="form-check-label" for="settings-switch5">Status visible to all</label>
+                            </div><!--end form-switch-->
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="settings-switch6">
+                                <label class="form-check-label" for="settings-switch6">Notifications Popup</label>
+                            </div><!--end form-switch-->
+                        </div><!--end /div-->               
+                    </div><!--end offcanvas-body-->
+                </div>
+                <!--end Rightbar/offcanvas-->
+                <!--end Rightbar-->
+                <!--Start Footer-->
+                
+             <app-footer></app-footer> 
+                
+                <!--end footer-->
+            </div>
+            <!-- end page content -->
+        </div>
+        <!-- end page-wrapper -->
+
+        <!-- Javascript  -->  
+        <!-- vendor js -->
+        
+      
+    </body>
+    <!--end body-->
+
+<!-- Mirrored from mannatthemes.com/rizz/default/forms-elements.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 17 Jul 2026 08:44:40 GMT -->
+</html>

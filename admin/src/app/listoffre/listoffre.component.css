@@ -1,0 +1,114 @@
+/* ============================================
+   Wrapper : scroll horizontal, ne pas couper
+   ============================================ */
+.offre-table-wrap {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  -webkit-overflow-scrolling: touch;
+  /* force le wrapper à ne pas être limité par un parent overflow:hidden */
+  position: relative;
+}
+
+/* ============================================
+   Tableau
+   ============================================ */
+.table-offre {
+  /* table-layout: auto laisse le navigateur calculer les largeurs
+     et évite que les colonnes de droite disparaissent avec fixed */
+  table-layout: auto;
+  min-width: 1300px;   /* assure que la scrollbar apparaît avant que les colonnes se coupent */
+  width: max-content;  /* la table prend la largeur de son contenu réel */
+  white-space: nowrap;
+  border-collapse: collapse;
+}
+
+/* Description : seule colonne autorisée à wrapper */
+.desc-cell {
+  white-space: normal;
+  word-break: break-word;
+  min-width: 180px;
+  max-width: 220px;
+}
+
+/* ============================================
+   Image
+   ============================================ */
+.offre-img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+/* ============================================
+   Colonne Action — les deux boutons côte à côte
+   ============================================ */
+.action-cell {
+  min-width: 160px;
+  white-space: nowrap;
+}
+
+.action-cell .btn {
+  display: inline-block;
+}
+
+/* ============================================
+   Modal modifier inline
+   ============================================ */
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1040;
+}
+
+.modal-custom {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.modal-custom-dialog {
+  background: #fff;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  overflow-y: auto;
+  pointer-events: all;
+  box-shadow: 0 8px 32px rgba(0,0,0,.2);
+}
+
+.modal-custom-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.modal-custom-header h5 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.btn-close-custom {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #6c757d;
+  line-height: 1;
+}
+
+.modal-custom-body {
+  padding: 1.25rem;
+}

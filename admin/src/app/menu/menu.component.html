@@ -1,0 +1,100 @@
+<div class="startbar d-print-none">
+            <!--start brand-->
+            <div class="brand">
+                <a href="index.html" class="logo">
+                    <span>
+                        <img src="assets/images/logo.png" style="    width: 150px;
+    height: 90px;
+" alt="logo-small" class="logo-sm">
+                    </span>
+                    <span class="">
+                        <img src="assets/images/logo-light.png" alt="logo-large" class="logo-lg logo-light">
+                    </span>
+                </a>
+            </div>
+            <!--end brand-->
+            <!--start startbar-menu-->
+            <div class="startbar-menu" >
+                <div class="startbar-collapse" id="startbarCollapse" data-simplebar>
+                    <div class="d-flex align-items-start flex-column w-100">
+                        <!-- Navigation -->
+                        <ul class="navbar-nav mb-auto w-100">
+                            <li class="menu-label pt-0 mt-0">
+                                <span>Main Menu</span>
+                            </li>
+
+                            <!-- Dashboard -->
+                            <li class="nav-item">
+                                <a class="nav-link" routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
+                                    <i class="iconoir-home-simple menu-icon"></i>
+                                    <span>Dashboard</span>
+                                </a>
+                            </li><!--end nav-item-->
+
+                            <!-- Administrateur (sous-menu) -->
+                            <li class="nav-item">
+                                <a class="nav-link" href="#sidebarAdmin" data-bs-toggle="collapse" role="button"
+                                    aria-expanded="false" aria-controls="sidebarAdmin">
+                                    <i class="iconoir-profile-circle menu-icon"></i>
+                                    <span>Administrateur</span>
+                                </a>
+                                <div class="collapse" id="sidebarAdmin">
+                                    <ul class="nav flex-column">
+                                        <li class="nav-item">
+                                            <a class="nav-link" routerLink="/ajouteradmin" routerLinkActive="active">Ajouter Admin</a>
+                                        </li><!--end nav-item-->
+                                        <li class="nav-item">
+                                            <a class="nav-link" routerLink="/listadmin" routerLinkActive="active">Liste Admin</a>
+                                        </li><!--end nav-item-->
+                                    </ul><!--end nav-->
+                                </div><!--end sidebarAdmin-->
+                            </li><!--end nav-item-->
+
+                            <!-- Liste Candidat -->
+                            <li class="nav-item">
+                                <a class="nav-link" routerLink="/listcandidat" routerLinkActive="active">
+                                    <i class="iconoir-group menu-icon"></i>
+                                    <span>Liste Candidat</span>
+                                </a>
+                            </li><!--end nav-item-->
+
+                            <!-- Liste Contact -->
+                            <li class="nav-item">
+                                <a class="nav-link" routerLink="/listcontact" routerLinkActive="active">
+                                    <i class="iconoir-mail menu-icon"></i>
+                                    <span>Liste Contact</span>
+                                </a>
+                            </li><!--end nav-item-->
+
+                            <!-- Offre (sous-menu) -->
+                            <li class="nav-item">
+                                <a class="nav-link" href="#sidebarOffre" data-bs-toggle="collapse" role="button"
+                                    aria-expanded="false" aria-controls="sidebarOffre">
+                                    <i class="iconoir-page menu-icon"></i>
+                                    <span>Offre</span>
+                                </a>
+                                <div class="collapse" id="sidebarOffre">
+                                    <ul class="nav flex-column">
+                                        <li class="nav-item">
+                                            <a class="nav-link" routerLink="/ajouteroffre" routerLinkActive="active">Ajouter Offre</a>
+                                        </li><!--end nav-item-->
+                                        <li class="nav-item">
+                                            <a class="nav-link" routerLink="/listoffre" routerLinkActive="active">Liste des Offres</a>
+                                        </li><!--end nav-item-->
+                                    </ul><!--end nav-->
+                                </div><!--end sidebarOffre-->
+                            </li><!--end nav-item-->
+
+                            <!-- Postulations -->
+                            <li class="nav-item">
+                                <a class="nav-link" routerLink="/litpostulations" routerLinkActive="active">
+                                    <i class="iconoir-send-mail menu-icon"></i>
+                                    <span>Postulations</span>
+                                </a>
+                            </li><!--end nav-item-->
+
+                        </ul><!--end navbar-nav--->
+                    </div>
+                </div><!--end startbar-collapse-->
+            </div><!--end startbar-menu-->    
+        </div>

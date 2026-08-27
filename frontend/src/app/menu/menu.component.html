@@ -1,0 +1,100 @@
+    <!-- Top Header Wrapper Start -->
+    <div class="jp_top_header_main_wrapper">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                    <div class="jp_top_header_left_wrapper">
+                        <div class="jp_top_header_left_cont">
+                            <p><i class="fa fa-phone"></i> &nbsp;Téléphone &nbsp;+123456789</p>
+                            <p class=""><i class="fa fa-envelope"></i> &nbsp;Email :&nbsp;<a href="#">Email@exemple.com</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                    <div class="jp_top_header_right_wrapper">
+                        <div class="jp_top_header_right_cont">
+                            <ul>
+                                <li *ngIf="!isLoggedIn"><a routerLink="/register"><i class="fa fa-user"></i>&nbsp; S'INSCRIRE</a></li>
+                                <li *ngIf="!isLoggedIn"><a routerLink="/login"><i class="fa fa-sign-in"></i>&nbsp; CONNEXIOn</a></li>
+                                <li *ngIf="isLoggedIn"><span><i class="fa fa-user-circle"></i>&nbsp; {{ userDetails?.prenom }} {{ userDetails?.nom }}</span></li>
+                                <li *ngIf="isLoggedIn"><a href="javascript:;" (click)="logout()"><i class="fa fa-sign-out"></i>&nbsp; DÉCONNEXION</a></li>
+                            </ul>
+                        </div>
+                        <div class="jp_top_header_right__social_cont">
+                            <ul>
+                                <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+                                <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fa fa-pinterest-p"></i></a></li>
+                                <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                                <li><a href="#"><i class="fa fa-google-plus"></i></a></li>
+                                <li><a href="#"><i class="fa fa-vimeo"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Top Header Wrapper End -->
+    <!-- Header Wrapper Start -->
+    <div class="jp_top_header_img_wrapper">
+        <div class="gc_main_menu_wrapper">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12 hidden-xs hidden-sm full_width">
+                        <div class="gc_header_wrapper">
+                            <div class="gc_logo">
+                                <a routerLink="/home"><img src="assets/images/header/logo.png.png" alt="Logo" title="Job Pro" class="img-responsive" style="width: 100px;"></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12 full_width">
+                        <div class="header-area hidden-menu-bar stick" id="sticker">
+                            <!-- mainmenu start -->
+                            <div class="mainmenu">
+                                <div class="gc_right_menu">
+                                    <ul>
+                                        <li id="search_button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Capa_3" x="0px" y="0px" viewBox="0 0 451 451" style="enable-background:new 0 0 451 451;" xml:space="preserve"><g><path id="search" d="M447.05,428l-109.6-109.6c29.4-33.8,47.2-77.9,47.2-126.1C384.65,86.2,298.35,0,192.35,0C86.25,0,0.05,86.3,0.05,192.3   s86.3,192.3,192.3,192.3c48.2,0,92.3-17.8,126.1-47.2L428.05,447c2.6,2.6,6.1,4,9.5,4s6.9-1.3,9.5-4   C452.25,441.8,452.25,433.2,447.05,428z M26.95,192.3c0-91.2,74.2-165.3,165.3-165.3c91.2,0,165.3,74.2,165.3,165.3   s-74.1,165.4-165.3,165.4C101.15,357.7,26.95,283.5,26.95,192.3z" fill="#23c0e9"/></g></svg>
+                                        </li>
+                                        <li>
+                                            <div id="search_open" class="gc_search_box">
+                                                <input type="text" placeholder="Rechercher ici">
+                                                <button><i class="fa fa-search" aria-hidden="true"></i></button>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <ul class="float_left">
+                                    <li class="has-mega gc_main_navigation"><a routerLink="/home" class="gc_main_navigation">  Accueil&nbsp;</a>
+                                        <!-- mega menu start -->
+                                      
+                                    </li>
+                                    <li class="has-mega gc_main_navigation"><a routerLink="/about" class="gc_main_navigation">  À Propos&nbsp;</a>
+                                        <!-- mega menu start -->
+                                       
+                                    </li>
+                                    <li class="parent gc_main_navigation"><a routerLink="/offre" class="gc_main_navigation">Offre &nbsp;</a>
+                                        <!-- sub menu start -->
+                                     
+                                        <!-- sub menu end -->
+                                    </li>
+									<li class="has-mega gc_main_navigation"><a routerLink="/contact" class="gc_main_navigation">  Contact&nbsp;</a>
+                                        <!-- mega menu start -->
+                                       
+                                    </li>
+                                   
+                                </ul>
+                            </div>
+                            <!-- mainmenu end -->
+                            <!-- mobile menu area start -->
+                            
+                        </div>
+                    </div>
+                    <!-- mobile menu area end -->
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header Wrapper End -->

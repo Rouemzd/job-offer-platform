@@ -1,0 +1,91 @@
+<body>
+    <app-header></app-header>
+    <app-menu></app-menu>
+    <div class="startbar-overlay d-print-none"></div>
+
+    <div class="page-wrapper">
+        <div class="page-content">
+            <div class="container-xxl">
+                <div class="row justify-content-center">
+                    <div class="col-12">
+                        <div class="card">
+                            <div class="card-header">
+                                <div class="row align-items-center">
+                                    <div class="col">
+                                        <h4 class="card-title">Modifier administrateur</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body pt-0">
+                                <form (ngSubmit)="updateAdmin()" [formGroup]="adminForm">
+                                    <div class="row">
+                                        <div class="col-lg-12">
+
+                                            <div class="mb-3 row">
+                                                <label class="col-sm-2 col-form-label text-end">Nom</label>
+                                                <div class="col-sm-10">
+                                                    <input formControlName="nom" class="form-control" type="text">
+                                                    <small class="text-danger" *ngIf="nom?.invalid && nom?.touched">
+                                                        {{ getErrorMessage(nom, 'nom') }}
+                                                    </small>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3 row">
+                                                <label class="col-sm-2 col-form-label text-end">Prénom</label>
+                                                <div class="col-sm-10">
+                                                    <input formControlName="prenom" class="form-control" type="text">
+                                                    <small class="text-danger" *ngIf="prenom?.invalid && prenom?.touched">
+                                                        {{ getErrorMessage(prenom, 'prenom') }}
+                                                    </small>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3 row">
+                                                <label class="col-sm-2 col-form-label text-end">Email</label>
+                                                <div class="col-sm-10">
+                                                    <input formControlName="email" class="form-control" type="email">
+                                                    <small class="text-danger" *ngIf="email?.invalid && email?.touched">
+                                                        {{ getErrorMessage(email, 'email') }}
+                                                    </small>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3 row">
+                                                <label class="col-sm-2 col-form-label text-end">Mot de passe</label>
+                                                <div class="col-sm-10">
+                                                    <input formControlName="mdp" class="form-control" type="password">
+                                                    <small class="text-danger" *ngIf="mdp?.invalid && mdp?.touched">
+                                                        {{ getErrorMessage(mdp, 'mdp') }}
+                                                    </small>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3 row">
+                                                <label class="col-sm-2 col-form-label text-end">Rôle</label>
+                                                <div class="col-sm-10">
+                                                    <select formControlName="role" class="form-select">
+                                                        <option value="">-- Sélectionner un rôle --</option>
+                                                        <option value="superAdmin">Super Admin</option>
+                                                        <option value="sousAdmin">Sous Admin</option>
+                                                    </select>
+                                                    <small class="text-danger" *ngIf="role?.invalid && role?.touched">
+                                                        {{ getErrorMessage(role, 'role') }}
+                                                    </small>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Modifier</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <app-footer></app-footer>
+        </div>
+    </div>
+</body>

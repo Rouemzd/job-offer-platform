@@ -1,0 +1,83 @@
+<!-- Top Scroll End -->
+<app-menu></app-menu>
+    <!-- jp Tittle Wrapper Start -->
+    <div class="jp_tittle_main_wrapper">
+        <div class="jp_tittle_img_overlay"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="jp_tittle_heading_wrapper">
+                        <div class="jp_tittle_heading">
+                            <h2>Connexion</h2>
+                        </div>
+                        <div class="jp_tittle_breadcrumb_main_wrapper">
+                            <div class="jp_tittle_breadcrumb_wrapper">
+                                <ul>
+                                    <li><a routerLink="/home">Accueil</a> <i class="fa fa-angle-right"></i></li>
+                                    <li>Connexion</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- jp Tittle Wrapper End -->
+
+    <!-- jp login wrapper start -->
+    <div class="login_section">
+        <!-- login_form_wrapper -->
+        <div class="login_form_wrapper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 col-md-offset-2">
+                        <!-- login_wrapper -->
+                        <h1>CONNEXION À VOTRE COMPTE</h1>
+                        <div class="login_wrapper">
+                            <form [formGroup]="loginForm" (ngSubmit)="login()">
+                                <div class="formsix-pos">
+                                    <div class="form-group i-email">
+                                        <input formControlName="email" type="email" class="form-control" id="email2" placeholder="Email *">
+                                        <small class="text-danger" *ngIf="email?.invalid && email?.touched">
+                                            <span *ngIf="email?.errors?.['required']">L'email est obligatoire.</span>
+                                            <span *ngIf="email?.errors?.['pattern']">Format d'email invalide.</span>
+                                        </small>
+                                    </div>
+                                </div>
+                                <div class="formsix-e">
+                                    <div class="form-group i-password">
+                                        <input formControlName="mdp" type="password" class="form-control" id="password2" placeholder="Mot de passe *">
+                                        <small class="text-danger" *ngIf="mdp?.invalid && mdp?.touched">
+                                            <span *ngIf="mdp?.errors?.['required']">Le mot de passe est obligatoire.</span>
+                                            <span *ngIf="mdp?.errors?.['minlength']">Minimum 3 caractères.</span>
+                                        </small>
+                                    </div>
+                                </div>
+                                <div class="login_remember_box">
+                                    <label class="control control--checkbox">Se souvenir de moi
+                                        <input type="checkbox">
+                                        <span class="control__indicator"></span>
+                                    </label>
+                                    <a href="#" class="forget_password">Mot de passe oublié</a>
+                                </div>
+                                <div class="login_btn_wrapper">
+                                    <button type="submit" class="btn btn-primary login_btn" [disabled]="isLocked">
+                                        Connexion
+                                    </button>
+                                </div>
+                            </form>
+                            <div class="login_message">
+                                <p>Pas encore de compte ? <a routerLink="/register"> S'inscrire </a></p>
+                            </div>
+                        </div>
+                        <p>Si vous utilisez un ordinateur public ou partagé, nous vous recommandons de vous déconnecter afin d'éviter tout accès non autorisé à votre compte.</p>
+                        <!-- /.login_wrapper-->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /.login_form_wrapper-->
+    </div>
+    <!-- jp login wrapper end -->
+    <app-footer></app-footer>

@@ -1,0 +1,65 @@
+/* Global layout fix */
+
+html, body {
+  overflow-x: auto;
+}
+
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-wrapper .page-content {
+  flex: 1 0 auto;
+  padding-bottom: 16px !important;
+}
+
+.footer {
+  position: relative !important;
+  bottom: auto !important;
+  flex-shrink: 0;
+}
+
+.container-xxl,
+.container-fluid,
+.container {
+  max-width: 100%;
+}
+
+.row {
+  --bs-gutter-x: 1.5rem;
+}
+
+/* ─── Fix scroll horizontal du tableau dans page-content ───
+   NE PAS mettre overflow-x: hidden ici : ça coupe les tableaux larges.
+   Le thème gère lui-même le décalage de la sidebar. */
+@media (min-width: 680px) {
+  .page-wrapper .page-content {
+    max-width: calc(100vw - var(--bs-startbar-width, 270px));
+    overflow-x: visible;
+  }
+}
+
+/* Le canvas du graphique */
+.chart-card {
+  margin: 16px auto;
+  max-width: 420px;
+  background: #ffffff !important;
+  color: #212529 !important;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+  padding: 16px 16px 12px;
+}
+
+.chart-title,
+.chart-subtitle { color: inherit !important; }
+.chart-card-header { margin-bottom: 12px; }
+.chart-title { margin: 0 0 4px; font-size: 1rem; font-weight: 600; }
+.chart-subtitle { font-size: .8rem; color: #6c757d; }
+.chart-body { position: relative; width: 100%; height: 280px; }
+.chart-body canvas { display: block; }
+
+@media (max-width: 576px) {
+  .chart-card { max-width: 100%; }
+}

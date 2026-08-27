@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-startbar="light" data-bs-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <title>Rizz | Liste Candidats</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+</head>
+<body>
+<!-- Top Bar Start -->
+<app-header> </app-header>
+<!-- Top Bar End -->
+
+<!-- leftbar-tab-menu -->
+<app-menu></app-menu>
+<div class="startbar-overlay d-print-none"></div>
+<!-- end leftbar-tab-menu -->
+
+<div class="page-wrapper">
+  <div class="page-content">
+    <div class="container-xxl">
+      <div class="row justify-content-center">
+        <div class="col-12">
+          <div class="card">
+            <div class="card-header">
+              <div class="row align-items-center">
+                <div class="col">
+                  <h4 class="card-title">Candidats Details</h4>
+                </div>
+              </div>
+            </div>
+            <div class="card-body pt-0">
+              <div class="table-responsive">
+                <table class="table datatable" id="datatable_1">
+                  <thead class="table-light">
+                    <tr>
+                      <th>id</th>
+                      <th>Nom</th>
+                      <th>Prénom</th>
+                      <th>Email</th>
+                      <th>Téléphone</th>
+                      <th>Adresse</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr *ngFor="let candidat of listeCandidat">
+                      <td>{{ candidat.id }}</td>
+                      <td>{{ candidat.nom }}</td>
+                      <td>{{ candidat.prenom }}</td>
+                      <td>{{ candidat.email }}</td>
+                      <td>{{ candidat.tlf }}</td>
+                      <td>{{ candidat.address }}</td>
+                      <td>
+                        <button type="button" class="btn btn-success">modifier</button>
+                        <button (click)="DeleteCandidat(candidat)" type="button" class="btn btn-danger">supprimer</button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <app-footer></app-footer>
+  </div>
+</div>
+
+</body>
+</html>

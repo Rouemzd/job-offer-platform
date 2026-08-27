@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-startbar="light" data-bs-theme="light">
+
+    
+<!-- Mirrored from mannatthemes.com/rizz/default/tables-datatable.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 17 Jul 2026 08:44:52 GMT -->
+<head>
+        
+
+        <meta charset="utf-8" />
+                <title>Rizz | Rizz - Admin & Dashboard Template</title>
+                <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+                <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+                <meta content="" name="author" />
+                <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+               
+
+    </head>
+
+    
+    <!-- Top Bar Start -->
+    <body>
+        <!-- Top Bar Start -->
+        <app-header> </app-header>
+        <!-- Top Bar End -->
+        <!-- leftbar-tab-menu -->
+      <app-menu></app-menu>
+        <div class="startbar-overlay d-print-none"></div>
+        <!-- end leftbar-tab-menu-->
+
+
+        <div class="page-wrapper">
+
+            <!-- Page Content-->
+            <div class="page-content">
+                <div class="container-xxl">
+                    
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-header">
+                                    <div class="row align-items-center">
+                                        <div class="col">                      
+                                            <h4 class="card-title">Customers Details</h4>                      
+                                        </div><!--end col-->
+                                    </div>  <!--end row-->                                  
+                                </div><!--end card-header-->
+                                <div class="card-body pt-0">
+  <div class="table-responsive">
+    <table class="table datatable" id="datatable_1">
+      <thead class="table-light">
+        <tr>
+          <th>id</th>
+          <th>Nom</th>
+          <th>Prénom</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let admin of listeAdmin">
+          <td>{{ admin.id }}</td>
+          <td>{{ admin.nom }}</td>
+          <td>{{ admin.prenom }}</td>
+          <td>{{ admin.email }}</td>
+          <td>{{ admin.role }}</td>
+          <td> <a href="/modifieradmin/{{ admin.id }}" type="submit" class="btn btn-success">modifier</a>
+               <button (click)="DeleteAdmin(admin)" type="submit" class="btn btn-danger">supprimer </button>
+            
+          </td>
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+</div><!--end card-body--> 
+                            </div><!--end card--> 
+                        </div> <!--end col-->                                                        
+                    </div><!--end row-->
+                                       
+                </div><!-- container -->
+                <!--Start Rightbar-->
+                <!--Start Rightbar/offcanvas-->
+               
+                <!--end Rightbar/offcanvas-->
+                <!--end Rightbar-->
+                <!--Start Footer-->
+                
+              <app-footer></app-footer>  
+                
+                <!--end footer-->
+            </div>
+            <!-- end page content -->
+        </div>
+        <!-- end page-wrapper -->
+
+        <!-- Javascript  -->  
+        <!-- vendor js -->
+        
+        
+       
+    </body>
+    <!--end body-->
+
+<!-- Mirrored from mannatthemes.com/rizz/default/tables-datatable.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 17 Jul 2026 08:44:52 GMT -->
+</html>
